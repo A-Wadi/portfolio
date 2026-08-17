@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/bootstrap-grid.min.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./css/animate.min.css">
+  <title>YOPS</title>
+</head>
+
+<body>
+
+  <div class="loader">
+    <img class="animate__animated animate__bounce animate__fast" src="./imgs/logo.svg" width="100" height="100" alt="">
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="row align-items-center justify-content-between gx-4">
+        <div class="col-auto">
+          <a href="" class="link_logo">
+            <img src="./imgs/logo.svg" width="88" height="40" alt="logo">
+          </a>
+        </div>
+        <div class="col-auto">
+          <div class="links">
+            <a href="">
+              Home
+            </a>
+            <a href="">
+              Features
+            </a>
+            <a href="">
+              How It Works
+            </a>
+            <a href="">
+              Testimonials
+            </a>
+          </div>
+          <div class="bg_mobile"></div>
+        </div>
+        <div class="col-auto d-inline-flex align-items-center gap-4">
+          <a href="" class="link_btn">
+            Sign Up/Download
+          </a>
+          <span class="d-md-none open_menu_mobile">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.6665 32.0002C2.6665 30.5274 3.86042 29.3335 5.33317 29.3335H58.6665C60.1393 29.3335 61.3332 30.5274 61.3332 32.0002C61.3332 33.473 60.1393 34.6668 58.6665 34.6668H5.33317C3.86042 34.6668 2.6665 33.473 2.6665 32.0002Z"
+                fill="#E62D2D" stroke="black" stroke-width="0.00064" />
+              <path
+                d="M2.6665 10.6667C2.6665 9.19392 3.86042 8 5.33317 8H58.6665C60.1393 8 61.3332 9.19392 61.3332 10.6667C61.3332 12.1394 60.1393 13.3333 58.6665 13.3333H5.33317C3.86042 13.3333 2.6665 12.1394 2.6665 10.6667Z"
+                fill="#E62D2D" stroke="black" stroke-width="0.00064" />
+              <path
+                d="M2.6665 53.3332C2.6665 51.8604 3.86042 50.6665 5.33317 50.6665H58.6665C60.1393 50.6665 61.3332 51.8604 61.3332 53.3332C61.3332 54.806 60.1393 55.9998 58.6665 55.9998H5.33317C3.86042 55.9998 2.6665 54.806 2.6665 53.3332Z"
+                fill="#E62D2D" stroke="black" stroke-width="0.00064" />
+            </svg>
+
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero mb_sec">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="img wow animate__bounceInDown">
+            <img src="./imgs/img_hero.svg" width="100" height="100" alt="">
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="text wow animate__bounceInUp">
+            <span class="mb-2 ele_linear_gradient_border">
+              <svg width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M9.37485 0.75V6.75C9.37485 6.94891 9.29583 7.13968 9.15518 7.28033C9.01453 7.42098 8.82376 7.5 8.62485 7.5H7.87485C7.67594 7.5 7.48517 7.42098 7.34452 7.28033C7.20387 7.13968 7.12485 6.94891 7.12485 6.75V4.125H4.87485V6.75C4.87485 6.94891 4.79583 7.13968 4.65518 7.28033C4.51452 7.42098 4.32376 7.5 4.12485 7.5H3.37485C3.17594 7.5 2.98517 7.42098 2.84452 7.28033C2.70387 7.13968 2.62485 6.94891 2.62485 6.75V0.75C2.62485 0.551088 2.70387 0.360322 2.84452 0.21967C2.98517 0.0790176 3.17594 0 3.37485 0H4.12485C4.32376 0 4.51452 0.0790176 4.65518 0.21967C4.79583 0.360322 4.87485 0.551088 4.87485 0.75V3.375H7.12485V0.75C7.12485 0.551088 7.20387 0.360322 7.34452 0.21967C7.48517 0.0790176 7.67594 0 7.87485 0H8.62485C8.82376 0 9.01453 0.0790176 9.15518 0.21967C9.29583 0.360322 9.37485 0.551088 9.37485 0.75ZM1.68735 1.125H1.49985C1.30094 1.125 1.11017 1.20402 0.969517 1.34467C0.828865 1.48532 0.749847 1.67609 0.749847 1.875V3.375H0.387504C0.290597 3.37357 0.196743 3.40889 0.124822 3.47385C0.0529014 3.53882 0.00824893 3.6286 -0.000152619 3.72516C-0.00355852 3.77645 0.00361868 3.8279 0.0209332 3.8763C0.0382477 3.92471 0.0653297 3.96904 0.100497 4.00653C0.135664 4.04403 0.178166 4.07389 0.225362 4.09427C0.272557 4.11465 0.32344 4.12511 0.374847 4.125H0.749847V5.625C0.749847 5.82391 0.828865 6.01468 0.969517 6.15533C1.11017 6.29598 1.30094 6.375 1.49985 6.375H1.68735C1.73708 6.375 1.78477 6.35525 1.81993 6.32008C1.85509 6.28492 1.87485 6.23723 1.87485 6.1875V1.3125C1.87485 1.26277 1.85509 1.21508 1.81993 1.17992C1.78477 1.14475 1.73708 1.125 1.68735 1.125ZM11.9998 3.72516C11.9915 3.62877 11.9469 3.53911 11.8752 3.47417C11.8035 3.40923 11.7099 3.37381 11.6131 3.375H11.2498V1.875C11.2498 1.67609 11.1708 1.48532 11.0302 1.34467C10.8895 1.20402 10.6988 1.125 10.4998 1.125H10.3123C10.2626 1.125 10.2149 1.14475 10.1798 1.17992C10.1446 1.21508 10.1248 1.26277 10.1248 1.3125V6.1875C10.1248 6.23723 10.1446 6.28492 10.1798 6.32008C10.2149 6.35525 10.2626 6.375 10.3123 6.375H10.4998C10.6988 6.375 10.8895 6.29598 11.0302 6.15533C11.1708 6.01468 11.2498 5.82391 11.2498 5.625V4.125H11.6248C11.6763 4.12511 11.7271 4.11465 11.7743 4.09427C11.8215 4.07389 11.864 4.04403 11.8992 4.00653C11.9344 3.96904 11.9614 3.92471 11.9788 3.8763C11.9961 3.8279 12.0033 3.77645 11.9998 3.72516Z"
+                  fill="url(#paint0_linear_55033_65)" />
+                <defs>
+                  <linearGradient id="paint0_linear_55033_65" x1="5.99985" y1="0" x2="5.99985" y2="7.5"
+                    gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#312A1F" />
+                    <stop offset="1" stop-color="#716048" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              #1 CUTTING EDGE HEALTH & FITNESS SOLUTION
+            </span>
+            <h1 class="mb-4">
+              New way to track your progression
+            </h1>
+            <p class="mb-5">
+              Track your workouts, monitor your progress, and stay motivated with our easy-to-use health and fitness
+              mobile app.
+            </p>
+            <div class="btns_hero">
+              <a class="btn_download ele_linear_gradient_border" href="">
+                Download Now and Get Fit
+              </a>
+              <a href="" class="btn_learn_more">
+                Learn more
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="features pb_sec">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto title">
+          <h2 class="mb-3 wow  animate__bounceIn">
+            Features Tailored for Your Success
+          </h2>
+          <p class="wow animate__bounceIn">
+            Explore our range of features designed to support you every step of the way. From personalized workout plans
+            to nutrition tracking, we’ve got you covered!
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid container-xl container_list_features">
+      <div class="row">
+        <div class="col-12">
+          <div class="list_features">
+            <div>
+              <span class="wow animate__bounceIn" data-wow-delay="0.2s">Feature 1</span>
+              <span class="wow animate__bounceIn" data-wow-delay="0.4s">Feature 2</span>
+            </div>
+            <div>
+              <span class="wow animate__bounceIn" data-wow-delay="0.6s">Feature 3</span>
+              <span class="wow animate__bounceIn" data-wow-delay="0.8s">Feature 4</span>
+            </div>
+            <div>
+              <span class="wow animate__bounceIn" data-wow-delay="1s">Feature 5</span>
+              <span class="wow animate__bounceIn" data-wow-delay="1.2s">Feature 6</span>
+            </div>
+            <div>
+              <span class="wow animate__bounceIn" data-wow-delay="1.4s">Feature 7</span>
+              <span class="wow animate__bounceIn" data-wow-delay="1.6s">Feature 8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="circles">
+      <svg data-wow-duration="3s" class="wow animate__bounceIn" width="1199" height="1256" viewBox="0 0 1199 1256"
+        fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.2" filter="url(#filter0_f_55034_176)">
+          <ellipse cx="599.187" cy="741.5" rx="342.612" ry="314.5" fill="url(#paint0_linear_55034_176)" />
+        </g>
+        <ellipse cx="599.321" cy="600" rx="289.672" ry="290" fill="url(#paint1_linear_55034_176)" />
+        <path opacity="0.5"
+          d="M599.32 175.5C833.499 175.5 1023.34 365.555 1023.34 600C1023.34 834.445 833.499 1024.5 599.32 1024.5C365.142 1024.5 175.302 834.445 175.302 600C175.302 365.555 365.142 175.5 599.32 175.5Z"
+          stroke="#A1A2A1" stroke-opacity="0.5" />
+        <path opacity="0.5"
+          d="M599.321 0.5C930.04 0.500132 1198.14 268.905 1198.14 600C1198.14 931.095 930.04 1199.5 599.321 1199.5C268.602 1199.5 0.5 931.095 0.5 600C0.5 268.905 268.602 0.5 599.321 0.5Z"
+          stroke="#A1A2A1" stroke-opacity="0.5" />
+        <defs>
+          <filter id="filter0_f_55034_176" x="56.5752" y="227" width="1085.22" height="1029"
+            filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix" />
+            <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+            <feGaussianBlur stdDeviation="100" result="effect1_foregroundBlur_55034_176" />
+          </filter>
+          <linearGradient id="paint0_linear_55034_176" x1="599.187" y1="427" x2="599.187" y2="1056"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-color="#E6E345" />
+            <stop offset="1" stop-color="#A1EE7D" />
+          </linearGradient>
+          <linearGradient id="paint1_linear_55034_176" x1="309.649" y1="442.5" x2="858.767" y2="711.009"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-color="#8D785A" />
+            <stop offset="1" stop-color="#443928" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <img src="./imgs/img_feature.png" width="100" height="100" alt="circles">
+    </div>
+  </div>
+
+  <div class="how_works">
+    <img src="./imgs/shape_rectangles_how_works.svg" alt="" class="shapeTop">
+    <img src="./imgs/shape_rectangles_how_works.svg" alt="" class="shapeBottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto title">
+          <h2 class="mb-3 wow  animate__bounceIn">
+            How It Works
+          </h2>
+          <p class="wow  animate__bounceIn">
+            FitLife tailors your fitness journey with personalized workouts, nutrition plans, and progress tracking.
+            Ready to experience it?
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="container container_slides">
+      <div class="row gx-xl-5 align-items-center">
+        <div class="col-xl-5 col-lg-5">
+          <div class="img wow  animate__bounceIn">
+
+            <div class="images_how_works swiper_how_works">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="./imgs/how_work_1.png" width="100" height="100" alt="image">
+                </div>
+                <div class="swiper-slide">
+                  <img src="./imgs/how_work_1.png" width="100" height="100" alt="image">
+                </div>
+                <div class="swiper-slide">
+                  <img src="./imgs/how_work_1.png" width="100" height="100" alt="image">
+                </div>
+              </div>
+            </div>
+
+            <!-- <img src="./imgs/img_how_works.png" width="100" height="100" alt="img"> -->
+            <svg class="svgShape" width="358" height="468" viewBox="0 0 358 468" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 179C0 80.141 80.141 0 179 0C277.859 0 358 80.141 358 179V468H0V179Z"
+                fill="url(#paint0_linear_14_2302)" />
+              <defs>
+                <linearGradient id="paint0_linear_14_2302" x1="179" y1="0" x2="179" y2="468"
+                  gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E6E345" />
+                  <stop offset="1" stop-color="#A1EE7D" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <svg width="902" height="912" viewBox="0 0 902 912" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g filter="url(#filter0_f_14_2301)">
+                <circle cx="446" cy="456" r="176" fill="url(#paint0_linear_14_2301)" />
+              </g>
+              <defs>
+                <filter id="filter0_f_14_2301" x="-10" y="0" width="912" height="912" filterUnits="userSpaceOnUse"
+                  color-interpolation-filters="sRGB">
+                  <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                  <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+                  <feGaussianBlur stdDeviation="140" result="effect1_foregroundBlur_14_2301" />
+                </filter>
+                <linearGradient id="paint0_linear_14_2301" x1="446" y1="280" x2="446" y2="632"
+                  gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E6E345" />
+                  <stop offset="1" stop-color="#A1EE7D" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+        <div class="col-xl-7 col-lg-7">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <b>
+                  <i></i>
+                  01
+                </b>
+                <h4>
+                  Tell Us About Yourself
+                </h4>
+                <p>
+                  Help us personalize your experience. Share your fitness goals and current fitness level through a
+                  quick
+                  and
+                  easy questionnaire.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <b>
+                  <i></i>
+                  02
+                </b>
+                <h4>
+                  Tell Us About Yourself
+                </h4>
+                <p>
+                  Help us personalize your experience. Share your fitness goals and current fitness level through a
+                  quick
+                  and
+                  easy questionnaire.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <b>
+                  <i></i>
+                  03
+                </b>
+                <h4>
+                  Tell Us About Yourself
+                </h4>
+                <p>
+                  Help us personalize your experience. Share your fitness goals and current fitness level through a
+                  quick
+                  and
+                  easy questionnaire.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <b>
+                  <i></i>
+                  04
+                </b>
+                <h4>
+                  Tell Us About Yourself
+                </h4>
+                <p>
+                  Help us personalize your experience. Share your fitness goals and current fitness level through a
+                  quick
+                  and
+                  easy questionnaire.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <b>
+                  <i></i>
+                  05
+                </b>
+                <h4>
+                  Tell Us About Yourself
+                </h4>
+                <p>
+                  Help us personalize your experience. Share your fitness goals and current fitness level through a
+                  quick
+                  and
+                  easy questionnaire.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container container_get_app_now">
+      <div class="row">
+        <div class="col-auto mx-auto">
+          <a href="" class="get_app_now ele_linear_gradient_border wow  animate__bounceIn">
+            Get The App Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="track">
+    <img class="shape_center" src="./imgs/shape_center_track.svg" width="100" height="100" alt="shape">
+    <img class="shape_top" src="./imgs/shape_top_track.svg" width="100" height="100" alt="shape">
+    <span class="blur blur1"></span>
+    <span class="blur blur2"></span>
+    <span class="blur blur3"></span>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto title">
+          <h2 class="mb-3 wow  animate__bounceIn">
+            Track Your Fitness Journey with Ease!
+          </h2>
+          <p class="wow  animate__bounceIn">
+            With our Interactive Progress Tracker, monitor your progress in real-time and stay motivated.
+          </p>
+        </div>
+      </div>
+
+      <div class="row_tracks">
+
+        <div class="row">
+          <div class="col-lg-6 col-md-6 wow  animate__bounceIn">
+            <h3>
+              Set Your Goals
+            </h3>
+            <p>
+              Define your fitness goals. Be it weight loss, muscle gain, or improving stamina, we’ve got you covered.
+            </p>
+          </div>
+          <div class="col-lg-5 col-md-6 colImg wow animate__jackInTheBox">
+            <div class="img">
+              <img src="./imgs/track_01.png" width="100" height="100" alt="track">
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-6 col-md-6 wow  animate__bounceIn">
+            <h3>
+              Track Your Progress
+            </h3>
+            <p>
+              Visualize your progress with our interactive tracker. Each workout, each healthy meal takes you one step
+              closer to your goal.
+            </p>
+          </div>
+          <div class="col-lg-5 col-md-6 colImg wow animate__jackInTheBox">
+            <div class="img">
+              <img src="./imgs/track_02.png" width="100" height="100" alt="track">
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-6 col-md-6 wow  animate__bounceIn">
+            <h3>
+              Celebrate Milestones
+            </h3>
+            <p>
+              Unlock milestones and celebrate your achievements. Every milestone is a testament to your dedication and
+              hard work.
+            </p>
+          </div>
+          <div class="col-lg-5 col-md-6 colImg wow animate__jackInTheBox">
+            <div class="img">
+              <img src="./imgs/track_03.png" width="100" height="100" alt="track">
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-6 col-md-6 wow  animate__bounceIn">
+            <h3>
+              Stay Motivated
+            </h3>
+            <p>
+              “Keep track of your progress and stay inspired. Remember, every step counts in your fitness journey.”
+            </p>
+          </div>
+          <div class="col-lg-5 col-md-6 colImg wow animate__jackInTheBox">
+            <div class="img">
+              <img src="./imgs/track_04.png" width="100" height="100" alt="track">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <div class="testimonials">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-12 title">
+          <h2 class="mb-3 wow  animate__bounceIn">
+            Transformations, Triumphs, and Testimonials
+          </h2>
+          <p class=" wow  animate__bounceIn">
+            Experience the FitLife difference through the stories of our users. From fitness breakthroughs to lifestyle
+            overhauls, see how FitLife has sparked change and inspired healthier lives.
+          </p>
+        </div>
+      </div>
+
+      <div class="row wow animate__bounceIn">
+        <div class="col-lg-8 col-xl-7 mx-auto">
+          <div class="swiper testimonial-main">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M4.59 3.11C4.59 6.18 3.06 7.41 0.29 7.45L0 6C1.6 5.84 2.39 5 2.28 3.7H0.83V0H4.59V3.11ZM10.49 3.11C10.49 6.18 8.96 7.41 6.19 7.45L5.89 6C7.49 5.84 8.28 5 8.17 3.7H6.73V0H10.49V3.11Z"
+                    fill="black" />
+                </svg>
+                <p>
+                  The user experience of this app is fantastic! It’s intuitive and easy to navigate. The personalized
+                  workout plans have really helped me stay consistent with my fitness routine.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M4.59 3.11C4.59 6.18 3.06 7.41 0.29 7.45L0 6C1.6 5.84 2.39 5 2.28 3.7H0.83V0H4.59V3.11ZM10.49 3.11C10.49 6.18 8.96 7.41 6.19 7.45L5.89 6C7.49 5.84 8.28 5 8.17 3.7H6.73V0H10.49V3.11Z"
+                    fill="black" />
+                </svg>
+                <p>
+                  This app is incredibly user-friendly and thoughtfully designed. Navigating through the features is
+                  effortless, and the tailored workout programs have made a big difference in my fitness journey.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M4.59 3.11C4.59 6.18 3.06 7.41 0.29 7.45L0 6C1.6 5.84 2.39 5 2.28 3.7H0.83V0H4.59V3.11ZM10.49 3.11C10.49 6.18 8.96 7.41 6.19 7.45L5.89 6C7.49 5.84 8.28 5 8.17 3.7H6.73V0H10.49V3.11Z"
+                    fill="black" />
+                </svg>
+                <p>
+                  The app delivers an excellent user experience. Everything feels smooth and well-organized, making it
+                  easy to find exactly what I need. The custom workout plans keep me motivated and on track.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M4.59 3.11C4.59 6.18 3.06 7.41 0.29 7.45L0 6C1.6 5.84 2.39 5 2.28 3.7H0.83V0H4.59V3.11ZM10.49 3.11C10.49 6.18 8.96 7.41 6.19 7.45L5.89 6C7.49 5.84 8.28 5 8.17 3.7H6.73V0H10.49V3.11Z"
+                    fill="black" />
+                </svg>
+                <p>
+                  I love how intuitive and clean the app feels. The interface is simple yet powerful, and the
+                  personalized training plans help me stay disciplined and consistent.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M4.59 3.11C4.59 6.18 3.06 7.41 0.29 7.45L0 6C1.6 5.84 2.39 5 2.28 3.7H0.83V0H4.59V3.11ZM10.49 3.11C10.49 6.18 8.96 7.41 6.19 7.45L5.89 6C7.49 5.84 8.28 5 8.17 3.7H6.73V0H10.49V3.11Z"
+                    fill="black" />
+                </svg>
+                <p>
+                  The overall experience is seamless and enjoyable. From navigation to workout recommendations,
+                  everything feels optimized for the user. The customized plans truly support long-term consistency.
+                </p>
+              </div>
+              <div class="swiper-slide">
+                <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M4.59 3.11C4.59 6.18 3.06 7.41 0.29 7.45L0 6C1.6 5.84 2.39 5 2.28 3.7H0.83V0H4.59V3.11ZM10.49 3.11C10.49 6.18 8.96 7.41 6.19 7.45L5.89 6C7.49 5.84 8.28 5 8.17 3.7H6.73V0H10.49V3.11Z"
+                    fill="black" />
+                </svg>
+                <p>
+                  Using this app has been a great experience. The design is clear and easy to navigate, and the
+                  personalized workout routines make it much easier to stick to my fitness goals.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="swiper swiper-persons wow animate__bounceIn">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./imgs/001.jpg" alt="">
+          <div>
+            <h5>
+              Person 001 21 45 2 145 2
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/002.jpg" alt="">
+          <div>
+            <h5>
+              Person 002
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/003.jpg" alt="">
+          <div>
+            <h5>
+              Person 003
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/004.jpg" alt="">
+          <div>
+            <h5>
+              Person 004
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/005.jpg" alt="">
+          <div>
+            <h5>
+              Person 005
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/006.jpg" alt="">
+          <div>
+            <h5>
+              Person 006
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/001.jpg" alt="">
+          <div>
+            <h5>
+              Person 001
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/002.jpg" alt="">
+          <div>
+            <h5>
+              Person 002
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/003.jpg" alt="">
+          <div>
+            <h5>
+              Person 003
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/004.jpg" alt="">
+          <div>
+            <h5>
+              Person 004
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/005.jpg" alt="">
+          <div>
+            <h5>
+              Person 005
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/006.jpg" alt="">
+          <div>
+            <h5>
+              Person 006
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/001.jpg" alt="">
+          <div>
+            <h5>
+              Person 001
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/002.jpg" alt="">
+          <div>
+            <h5>
+              Person 002
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/003.jpg" alt="">
+          <div>
+            <h5>
+              Person 003
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/004.jpg" alt="">
+          <div>
+            <h5>
+              Person 004
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/005.jpg" alt="">
+          <div>
+            <h5>
+              Person 005
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/006.jpg" alt="">
+          <div>
+            <h5>
+              Person 006
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/001.jpg" alt="">
+          <div>
+            <h5>
+              Person 001
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/002.jpg" alt="">
+          <div>
+            <h5>
+              Person 002
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/003.jpg" alt="">
+          <div>
+            <h5>
+              Person 003
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/004.jpg" alt="">
+          <div>
+            <h5>
+              Person 004
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/005.jpg" alt="">
+          <div>
+            <h5>
+              Person 005
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/006.jpg" alt="">
+          <div>
+            <h5>
+              Person 006
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/001.jpg" alt="">
+          <div>
+            <h5>
+              Person 001
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/002.jpg" alt="">
+          <div>
+            <h5>
+              Person 002
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/003.jpg" alt="">
+          <div>
+            <h5>
+              Person 003
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/004.jpg" alt="">
+          <div>
+            <h5>
+              Person 004
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/005.jpg" alt="">
+          <div>
+            <h5>
+              Person 005
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./imgs/006.jpg" alt="">
+          <div>
+            <h5>
+              Person 006
+            </h5>
+            <span>
+              Talent Discovery
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="before_footer">
+    <span class="blur blur1"></span>
+    <span class="blur blur2"></span>
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-8 order-1 order-lg-0">
+          <h6 class=" wow animate__bounceIn">
+            Ready to Ignite Your Fitness Journey?
+          </h6>
+          <p class=" wow animate__bounceIn">
+            Don’t just take our word for it, experience the transformation yourself! Download FitLife now and step into
+            a world of personalized fitness and health. Your journey to a healthier, fitter you starts here.
+          </p>
+          <a href="" class="ele_linear_gradient_border  wow animate__bounceIn">
+            Download Now and Get Fit
+          </a>
+        </div>
+        <div class="col-lg-4 d-inline-flex justify-content-center order-0 order-lg-1">
+          <div class="img d-inline-flex wow animate__bounceIn">
+            <img src="./imgs/before_footer.png" alt="phone" width="100" height="100">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="row gy-4 justify-content-between">
+        <div class="col-md-auto">
+          <a href="" class="link_logo">
+            <img src="./imgs/logo.svg" width="100" height="100" alt="logo" class="logo wow animate__bounceIn">
+          </a>
+        </div>
+        <div class="col-lg-8">
+          <div class="row gy-5 rowLinks">
+            <div class="col-md">
+              <ul class=" wow animate__bounceIn">
+                <li>
+                  COMPANY
+                </li>
+                <li>
+                  <a href="">
+                    Home
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    Features
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    How it works
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    Testimonials
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    Download The App
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-md">
+              <ul class=" wow animate__bounceIn">
+                <li>
+                  RESOURCES
+                </li>
+                <li>
+                  <a href="">
+                    Blog post name goes here
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    Blog post name goes here
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    Blog post name goes here
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    See all resources
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-md">
+              <ul class=" wow animate__bounceIn">
+                <li>
+                  ABOUT
+                </li>
+                <li>
+                  <a href="">
+                    Terms & Conditions
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    Privacy Policy
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-12">
+          <p class="copy_right wow animate__bounceIn">
+            Copyright © 2022 Company name
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/swiper-bundle.min.js"></script>
+  <script src="./js/wow.js"></script>
+  <script src="./js/main.js"></script>
+  <script>
+    const wow = new WOW({
+      boxClass: 'wow',
+      animateClass: 'animate__animated',
+      offset: 50,
+      mobile: false
+    })
+    wow.init();
+  </script>
+
+</body>
+
+</html>

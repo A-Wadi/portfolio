@@ -1,0 +1,10 @@
+<svg id="Component_161_1" data-name="Component 161 – 1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="Ellipse_31" data-name="Ellipse 31" fill="none" stroke="#707070" stroke-width="1">
+    <circle cx="12" cy="12" r="12" stroke="none"/>
+    <circle cx="12" cy="12" r="11.5" fill="none"/>
+  </g>
+  <g id="Icon_feather-mail" data-name="Icon feather-mail" transform="translate(3 1)">
+    <path id="Path_9244" data-name="Path 9244" d="M4.173,6h9.388a1.177,1.177,0,0,1,1.173,1.173v7.041a1.177,1.177,0,0,1-1.173,1.173H4.173A1.177,1.177,0,0,1,3,14.214V7.173A1.177,1.177,0,0,1,4.173,6Z" fill="none" stroke="#707070" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+    <path id="Path_9245" data-name="Path 9245" d="M14.734,9,8.867,14.134,3,9" transform="translate(0 -1.533)" fill="none" stroke="#707070" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1"/>
+  </g>
+</svg>

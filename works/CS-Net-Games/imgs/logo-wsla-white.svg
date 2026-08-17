@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.575" height="52.033" viewBox="0 0 174.575 52.033">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.664" y1="0.996" x2="0.406" y2="0.002" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="0.5" x2="1" y2="0.5" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Group_131" data-name="Group 131" transform="translate(-195.425 -6113.444)">
+    <g id="Group_7" data-name="Group 7" transform="translate(195.425 6113.444)">
+      <path id="Path_102" data-name="Path 102" d="M289.126,381.463c5.085,12.012,5.194,26.335,3.111,41.681h9.134c-.02-11.6-.486-24.43-2.381-36.134A22.445,22.445,0,0,1,289.126,381.463Z" transform="translate(-277.318 -371.111)" fill-rule="evenodd" fill="url(#linear-gradient)"/>
+      <path id="Path_103" data-name="Path 103" d="M309.085,380.661a22.179,22.179,0,0,1,0,44.355c-15.8,0-26.077-16.169-20.372-30.463-2.267,8.241-1.419,16.482,5.115,22.629a19.763,19.763,0,0,0,14.453,6.276,20.092,20.092,0,0,0,13.555-34.735c-5.5-5.859-16.551-8.42-24.172-4.828A21.718,21.718,0,0,1,309.085,380.661Z" transform="translate(-285.265 -374.287)" fill="#fff" fill-rule="evenodd"/>
+      <path id="Path_104" data-name="Path 104" d="M314.765,379.516c1.037,9.07-1.528,20.61-6.321,33.683l11.188-14.839a32.756,32.756,0,0,0,11.813-2.059l-25.576,34.541-12.681,0c.645-1.225,1.255-2.461,1.841-3.711a22.311,22.311,0,0,0,8.469-31.783A187.4,187.4,0,0,1,314.765,379.516Z" transform="translate(-261.226 -378.824)" fill="#fff" fill-rule="evenodd"/>
+      <path id="Path_105" data-name="Path 105" d="M288.81,388.958a2.127,2.127,0,1,0-2.064-2.123A2.1,2.1,0,0,0,288.81,388.958Z" transform="translate(-286.746 -358.264)" fill="#fff" fill-rule="evenodd"/>
+      <path id="Path_106" data-name="Path 106" d="M289.753,431.409c9.819-23.19,19.3-39.656,28.117-51.341a20.307,20.307,0,0,1,10.5,0,195.651,195.651,0,0,0-29.243,51.341Z" transform="translate(-274.834 -379.376)" fill-rule="evenodd" fill="url(#linear-gradient-2)"/>
+      <path id="Path_107" data-name="Path 107" d="M295.314,381.459a22.133,22.133,0,0,1,5.934,6.2q-.923,1.436-1.836,2.9a20.2,20.2,0,0,0-3.865-5,17.2,17.2,0,0,0-1.791-1.642Q294.537,382.662,295.314,381.459Z" transform="translate(-258.976 -371.126)" fill="#fff" fill-rule="evenodd"/>
+    </g>
+    <text id="WSLA_TECHNOLOGY_" data-name="WSLA TECHNOLOGY " transform="translate(254 6162.478)" fill="#fff" font-size="11" font-family="SegoeUI, Segoe UI" letter-spacing="0.07em"><tspan x="0" y="0">WSLA TECHNOLOGY </tspan></text>
+    <text id="Development_by" data-name="Development by" transform="translate(266 6147.782)" fill="#fff" font-size="10" font-family="SegoeUI, Segoe UI" letter-spacing="0.07em"><tspan x="0" y="0">Development by</tspan></text>
+  </g>
+</svg>
